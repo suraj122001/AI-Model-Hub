@@ -170,7 +170,37 @@ Rather than simply listing model names, the goal is to help users understand the
 
 \---
 
+## Application Screenshots
 
+Explore the current AI Model Hub application through the screenshots below.
+
+### Main Dashboard
+
+![AI Model Hub Dashboard](screenshots/dashboard.png)
+
+### Model Discovery
+
+Browse and discover AI models across providers and categories.
+
+![Model Discovery](screenshots/model-discovery.png)
+
+### Model Details
+
+Explore individual model information and available specifications.
+
+![Model Details](screenshots/model-details.png)
+
+### Model Comparison
+
+Compare AI models side by side to evaluate their available information.
+
+![Model Comparison](screenshots/model-comparison.png)
+
+### Django Administration
+
+Manage model catalogue data through the Django administration interface.
+
+![Django Administration](screenshots/django-homepage.png)
 
 \## 4. Technology Stack
 
