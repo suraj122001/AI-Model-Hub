@@ -174,6 +174,35 @@ Rather than simply listing model names, the goal is to help users understand the
 
 Explore the current AI Model Hub application through the screenshots below.
 
+# AI Model Hub
+
+\<p align="center">   \<strong>Discover, Explore and Compare AI Models\</strong> \</p>
+
+\<p align="center">   \<a href="[https://ai-model-hub-seven.vercel.app/](https://ai-model-hub-seven.vercel.app/)">     \<img src="[https://img.shields.io/badge/Live%20Demo-Visit%20Website-brightgreen?style=for-the-badge](https://img.shields.io/badge/Live%20Demo-Visit%20Website-brightgreen?style=for-the-badge)" alt="Live Demo">   \</a>   \<img src="[https://img.shields.io/badge/Frontend-Vercel-black?style=for-the-badge&logo=vercel](https://img.shields.io/badge/Frontend-Vercel-black?style=for-the-badge\&logo=vercel)" alt="Vercel">   \<img src="[https://img.shields.io/badge/Backend-Render-purple?style=for-the-badge](https://img.shields.io/badge/Backend-Render-purple?style=for-the-badge)" alt="Render">   \<img src="[https://img.shields.io/badge/Database-Neon%20PostgreSQL-green?style=for-the-badge](https://img.shields.io/badge/Database-Neon%20PostgreSQL-green?style=for-the-badge)" alt="Neon"> \</p>
+
+## 🚀 Live Application
+
+**Try AI Model Hub:** [https://ai-model-hub-seven.vercel.app/](https://ai-model-hub-seven.vercel.app/)
+
+The application is deployed and publicly accessible.
+
+### Production Deployment Architecture
+
+| Component      | Technology                            | Hosting |
+| -------------- | ------------------------------------- | ------- |
+| Frontend       | React, TypeScript, Vite, Tailwind CSS | Vercel  |
+| Backend        | Python, Django, Django REST Framework | Render  |
+| Database       | PostgreSQL                            | Neon    |
+| Source Control | Git, GitHub                           | GitHub  |
+
+**Production API:** [https://ai-model-hub-api.onrender.com](https://ai-model-hub-api.onrender.com)
+
+**Deployment Documentation:** [DEPLOYMENT.md](./DEPLOYMENT.md)
+
+---
+
+
+
 ### Main Dashboard
 
 ![AI Model Hub Dashboard](screenshots/dashboard.png)
