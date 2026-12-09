@@ -43,3 +43,8 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Local database backups and exports
+backend/db.sqlite3.backup
+backend/ai_model_hub_data.json
+.neon
