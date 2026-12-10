@@ -1,6 +1,6 @@
-\# AI Model Hub
+ AI Model Hub
 
-\### Discover. Understand. Compare. Choose the Right AI Model.
+Discover. Understand. Compare. Choose the Right AI Model.
 
 
 
@@ -28,7 +28,7 @@ AI Model Hub aims to bring this information together in one organized, searchabl
 
 
 
-\## 1. The Problem
+1. The Problem
 
 
 
@@ -60,7 +60,7 @@ Finding and comparing this information across multiple sources can be confusing 
 
 
 
-\## 2. Our Solution
+2. Our Solution
 
 
 
@@ -76,11 +76,11 @@ Rather than simply listing model names, the goal is to help users understand the
 
 
 
-\## 3. Current Features â€” Implemented in the MVP
+3. Current Features â€” Implemented in the MVP
 
 
 
-\### Model Discovery
+\ Model Discovery
 
 \- Browse AI models from different providers.
 
@@ -91,8 +91,7 @@ Rather than simply listing model names, the goal is to help users understand the
 \- View model details and technical specifications.
 
 
-
-\### Model Information
+\ Model Information
 
 \- Model name and provider.
 
@@ -110,7 +109,7 @@ Rather than simply listing model names, the goal is to help users understand the
 
 
 
-\### Model Comparison
+\ Model Comparison
 
 \- Compare up to three models.
 
@@ -122,7 +121,7 @@ Rather than simply listing model names, the goal is to help users understand the
 
 
 
-\### Pricing Information
+\ Pricing Information
 
 \- Store and display model pricing records.
 
@@ -134,7 +133,7 @@ Rather than simply listing model names, the goal is to help users understand the
 
 
 
-\### Benchmark Information
+\Benchmark Information
 
 \- Display available benchmark results.
 
@@ -144,7 +143,7 @@ Rather than simply listing model names, the goal is to help users understand the
 
 
 
-\### Backend and API
+\ Backend and API
 
 \- Django-powered backend.
 
@@ -156,7 +155,7 @@ Rather than simply listing model names, the goal is to help users understand the
 
 
 
-\### Frontend
+\ Frontend
 
 \- React and TypeScript.
 
@@ -170,23 +169,23 @@ Rather than simply listing model names, the goal is to help users understand the
 
 \---
 
-## Application Screenshots
+ Application Screenshots
 
 Explore the current AI Model Hub application through the screenshots below.
 
-# AI Model Hub
+AI Model Hub
 
 \<p align="center">   \<strong>Discover, Explore and Compare AI Models\</strong> \</p>
 
 \<p align="center">   \<a href="[https://ai-model-hub-seven.vercel.app/](https://ai-model-hub-seven.vercel.app/)">     \<img src="[https://img.shields.io/badge/Live%20Demo-Visit%20Website-brightgreen?style=for-the-badge](https://img.shields.io/badge/Live%20Demo-Visit%20Website-brightgreen?style=for-the-badge)" alt="Live Demo">   \</a>   \<img src="[https://img.shields.io/badge/Frontend-Vercel-black?style=for-the-badge&logo=vercel](https://img.shields.io/badge/Frontend-Vercel-black?style=for-the-badge\&logo=vercel)" alt="Vercel">   \<img src="[https://img.shields.io/badge/Backend-Render-purple?style=for-the-badge](https://img.shields.io/badge/Backend-Render-purple?style=for-the-badge)" alt="Render">   \<img src="[https://img.shields.io/badge/Database-Neon%20PostgreSQL-green?style=for-the-badge](https://img.shields.io/badge/Database-Neon%20PostgreSQL-green?style=for-the-badge)" alt="Neon"> \</p>
 
-## 🚀 Live Application
+ 🚀 Live Application
 
 **Try AI Model Hub:** [https://ai-model-hub-seven.vercel.app/](https://ai-model-hub-seven.vercel.app/)
 
 The application is deployed and publicly accessible.
 
-### Production Deployment Architecture
+ Production Deployment Architecture
 
 | Component      | Technology                            | Hosting |
 | -------------- | ------------------------------------- | ------- |
@@ -203,35 +202,35 @@ The application is deployed and publicly accessible.
 
 
 
-### Main Dashboard
+ Main Dashboard
 
 ![AI Model Hub Dashboard](screenshots/dashboard.png)
 
-### Model Discovery
+ Model Discovery
 
 Browse and discover AI models across providers and categories.
 
 ![Model Discovery](screenshots/model-discovery.png)
 
-### Model Details
+ Model Details
 
 Explore individual model information and available specifications.
 
 ![Model Details](screenshots/model-details.png)
 
-### Model Comparison
+ Model Comparison
 
 Compare AI models side by side to evaluate their available information.
 
 ![Model Comparison](screenshots/model-comparison.png)
 
-### Django Administration
+ Django Administration
 
 Manage model catalogue data through the Django administration interface.
 
 ![Django Administration](screenshots/django-homepage.png)
 
-\## 4. Technology Stack
+\ 4. Technology Stack
 
 
 
@@ -263,7 +262,7 @@ Manage model catalogue data through the Django administration interface.
 
 
 
-\## 5. How the Platform Works
+\ 5. How the Platform Works
 
 
 
